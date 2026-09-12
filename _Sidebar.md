@@ -1,4 +1,0 @@
-# **Inicio** 
-
-[[Bienvenida]]
-[[Inicio]]
