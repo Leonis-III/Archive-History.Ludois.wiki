@@ -6,4 +6,4 @@ Para más información, visita las distintas páginas que contienen información
 
 ***
 
-**¡Recuerda!**: toda esta información es ficticia. Para más información sobre este aspecto visita [[Manual para programas que traten esta información]]. 
+**¡Recuerda!**: toda esta información es ficticia. Para más información sobre este aspecto visita [[Inicio]], en específico el apartado para programas que traten la información disponible. 
