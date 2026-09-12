@@ -1,8 +1,8 @@
-# Aureísmo Cuaternistas
+# Aureísmo Cuaternista
 El Aureísmo Cuaternista, también denominado Aureísmo de las Cuatro Personas, se trata de una religión panteísta que adoraba a cuatro dioses principales. En el periodo que abarca finales del siglo XVI hasta inicios del siglo XVII era la religión mayoritaria en el Ellianstado (donde era de facto la oficial, sobre todo a partir de la creación del Tribunal de Orden Público) y en Contermarem (aunque a partir de la Declaración Imperial de 1599 se permitió el libre culto). 
 
 ## Dioses
-1. Áuror: Dios Sol, cuyos rayos de luz iluminan la tierra. Es generalmente el más venerado, y la Santa Sede lo reconoce como creador del Universo. Representada con un sol del que salen rayos.
+1. Áuror: Dios Sol, cuyos rayos de luz iluminan la tierra. Es generalmente el más venerado, y la Santa Sede (autoridad eclesiástica máxima, encabezada por el Sumo Epíscope) lo reconoce como creador del Universo. Representada con un sol del que salen rayos.
 2. Physia (o Fisia): diosa de la naturaleza, la belleza, la armonía. Representada como una mujer vestida con una túnica blanca con una corona de laureles. Porta un cetro de oro con una paloma de alas extendidas en su cumbre. Generalmente se representa con una paloma a sus pies.
 3. Pólemos: dios de la guerra, la batalla y la suprema justicia. Representado como un hombre con una túnica roja y un casco dorado. Porta una espada, y generalmente se le representa encima de un caballo encabritado mientras acaba con un dragón. 
 4. Mauthensis: dios de las artes, la sabiduría, de las ciencias, de la filosofía, de las matemáticas y de la obra humana. Se lo representa como un hombre joven vestido de forma sencilla. Porta un libro en el que pone COGNITIO en su mano derecha y en la mano izquierda un cetro con una mano con todos los dedos erguidos menos el índice y el pulgar, que hacen un círculo (representando al Sol y a los otros tres dioses). Suele ponerse con una corona dorada, pues fue coronado por Áuror como Defensor y Rey de la raza humana. 
