@@ -50,8 +50,8 @@ Sin embargo, la emperatriz consorte estaba exultante con este hecho, pues lo con
 
 Ludois V, sin embargo, no disfrutó tanto de este nuevo castillo dado su reducido tamaño que impedía albergar a la integridad del aparato político. Es por ello que revocó su decreto por el que lo nombraba residencia real oficial, y se trasladó la mayor parte del tiempo al Palacio Ducal de Buttencher en Vendomé. Allí, ordenó ampliarlo incluso más para convertirlo en el centro definitivo, convirtiéndolo así en residencia oficial. El propio emperador se trasladaba la mayor parte de los fines de semana a Sanct-Valout para residir con su esposa. En una de estas ocasiones fue concebida Marie Auditra, la segunda hija del matrimonio, que nació el 7 de mayo de 1594. 
 
-HISTORIA DE CONTERMAREM 
-Sublevación de Bonjácar y guerra en el virreinato de Nuevo Montespan
+## HISTORIA DE CONTERMAREM 
+### Sublevación de Bonjácar y guerra en el virreinato de Nuevo Montespan
 
 Sin embargo, no todo fue siempre tan afable y pastoral, pues los montepasinos no iban a dar tregua a la Corona imperial. De hecho, el gran error de esta fue dejarlos exiliarse al virreinato de Nuevo Montespan, primer territorio formal del Deocontinentis en el Secundcontinentis, formado por el ducado de Montespan, y extremadamente afín al sentimiento independentista de este. Es por ello que este próspero territorio se convirtió en un nido de nobles resentidos con el sistema contermarense. 
 
@@ -152,11 +152,11 @@ El 25 de marzo, Ludois Armand de Wessen-Instaud, II Conde de Wessen y III de Ins
 
 El conde-duque y el Emperador se dispusieron a reformar la situación montespantina. Por ello, promulgaron, el 18 de abril, los Edictos de Reugencitet (pues allí fueron ratificados por el Virrey y el Secretario Mayor cuando ambos se reunieron más tarde), entre cuyas medidas destacaron las siguientes:
 
-Desmantelación y requisamiento de cualquier fortaleza o arsenal que no esté registrado y permitido por la Corona Imperial.
-Limitación de guardias personales a 50 hombres, y pena de muerte a quien lo incumpliera.
-Supresión de varios títulos nobiliarios montespantinos y neomontespantinos, requisamiento de sus fortunas y patrimonio y detención si se opusieran.
-Establecimiento de la religión Cuaternista como única e imperial, y prohibición de la profesión pública de la unitarista.
-Ratificación del Tribunal de Orden Público de la Declaración Imperial, y aumento de competencias civiles y religiosas. 
+1. Desmantelación y requisamiento de cualquier fortaleza o arsenal que no esté registrado y permitido por la Corona Imperial.
+2. Limitación de guardias personales a 50 hombres, y pena de muerte a quien lo incumpliera.
+3. Supresión de varios títulos nobiliarios montespantinos y neomontespantinos, requisamiento de sus fortunas y patrimonio y detención si se opusieran.
+4. Establecimiento de la religión Cuaternista como única e imperial, y prohibición de la profesión pública de la unitarista.
+5. Ratificación del Tribunal de Orden Público de la Declaración Imperial, y aumento de competencias civiles y religiosas. 
 
 Con estas nuevas medidas, el emperador pretendía eliminar la amenaza militar. Las tareas de revisión fueron encomendadas a los habituales Intendentes.
 
@@ -171,12 +171,12 @@ El 1 de junio de 1598, efectivamente, Wessen-Instaud abandonó su cargo de virre
 Desafortunadamente, los Edictos no fueron del todo efectivos, sobre todo en cuanto al unitarismo. Turbas de fieles a esta religión habían atemorizado a sacerdotes cuaternistas en manifestaciones en distintas ciudades. Notoria fue, especialmente, la de Nuevo Montespan, con una enorme multitud abucheando enfrente de la catedral de la ciudad. También se informó de sabotajes en la construcción de la iglesia ordenada por Ludois V en la misma ciudad. 
 Es por ello mismo que Wessen-Instaud, consciente de que la sublevación previa no había sido solo llevada a cabo por nobles, sino por ciudadanos armados con palas y rastrillos, decidió proponerle a S.A.M. una revocación parcial de los mismos Edictos que él había firmado. Ludois V se mostró reticente, sobre todo porque no quería que las relaciones con la S.S. empeoraran. Sin embargo, en febrero de 1599 falleció Joann VII. Wessen-Instaud aprovechó el fallecimiento del Epíscope para convencer al emperador que era el momento de realizar una Declaración Imperial que reformase los edictos antes de que fuese demasiado tarde y un nuevo Epíscope pudiera reprenderlos. Es por ello que nace la Declaración Imperial del 23 de febrero de 1599, que estableció: 
 
-La religión Cuaternista es la predilecta del Imperio y la profesada por Su Áurea Majestad, pero se permitirá el libre culto de cualquier otra religión en el ámbito privado. No se permitirán templos a otras religiones en los centros de las ciudades, pero sí en los suburbios de estas y fuera de las ciudades mismas. 
-Supresión del Tribunal de Orden Público y de su autoridad eclesiástica. Sus competencias civiles pasan a la Audiencia virreinal regular. 
-Igualdad civil absoluta entre cualquier religión. 
-Posibilidad de veto de Su Áurea Majestad a ciertos actos religiosos no Cuaternistas cuando estos atenten contra los valores del Imperio.
-Ratificación de las medidas del Edicto de Reugencitet en cuanto a fortalezas no autorizadas y guardias personales.
-Creación de la Comisión Imperial Extraordinaria para el Socorro y Recuperación del virreinato de Nuevo Montespan.
+1. La religión Cuaternista es la predilecta del Imperio y la profesada por Su Áurea Majestad, pero se permitirá el libre culto de cualquier otra religión en el ámbito privado. No se permitirán templos a otras religiones en los centros de las ciudades, pero sí en los suburbios de estas y fuera de las ciudades mismas. 
+2. Supresión del Tribunal de Orden Público y de su autoridad eclesiástica. Sus competencias civiles pasan a la Audiencia virreinal regular. 
+3. Igualdad civil absoluta entre cualquier religión. 
+4. Posibilidad de veto de Su Áurea Majestad a ciertos actos religiosos no Cuaternistas cuando estos atenten contra los valores del Imperio.
+5. Ratificación de las medidas del Edicto de Reugencitet en cuanto a fortalezas no autorizadas y guardias personales.
+6. Creación de la Comisión Imperial Extraordinaria para el Socorro y Recuperación del virreinato de Nuevo Montespan.
 
 Dicha ley fue llevada al Consejo para la Justicia al día siguiente de su redacción y publicación. Era histórico. Los contemporáneos lo vieron como una muestra de debilidad de Ludois V. Los ultracuaternistas lo vieron como una falta de fe del propio Emperador. ¿Qué fue en realidad? Una maniobra política excelente para evitar que los nobles pudieran exaltar a los habitantes furiosos alegando falta de libertad de culto. Aunque no eran las medidas más beneficiosas según nuestros estándares actuales, es completamente cierto que sirvieron para que la población unitarista se sintiera querida por su Emperador. 
 
@@ -219,7 +219,7 @@ Al mismo tiempo se inician los juicios y primeras condenas de muerte, se destruy
 Se oficializa pena de cárcel o destierro a aquellos antiguos habitantes de los asentamientos que NO paguen impuestos atrasados PERO se concede amnistía y se les absuelve del pago de impuestos si juran PÚBLICAMENTE lealtad absoluta al emperador y a los distribuidores de su ley. 
 CONSECUENCIA: las familias, pobres y marginados unitaristas que habían caído en las garras de los radicales ahora se pueden trasladar intramuros para rendir culto. Además  pueden mantener sus casas en los suburbios dado el aumento de guardias para la seguridad. Pueden comerciar en las puertas de su templo y pueden alcanzar mayor prosperidad sin tener que pagar ni un solo impuesto atrasado solo con pronunciar una frase y cumplirla. Ahora, los radicales y milicianos son cada vez menos y más marginados y controlados. 
 
-CRONOLOGÍA II: Sucesos e insurreción perspectiva metropolitana, 1599-1604
+## CRONOLOGÍA II: Sucesos e insurreción perspectiva metropolitana, 1599-1604
 
 1599-1600
 Tras su regreso a Vendomé, Wessen-Instaud recupera sus funciones, que habían sido asumidas parcialmente por el consejero del Imperio. Asume el liderazgo de la Comisión Imperial de Socorro y Recuperación (creada mediante la Declaración Imperial de 1599 y vigente hasta que el emperador considere su disolución; abreviada como CSR en este escrito), junto al ministro del Imperio y el ministro de la Hacienda.
