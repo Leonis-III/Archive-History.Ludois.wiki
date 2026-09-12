@@ -8,7 +8,7 @@ Esta enciclopedia reúne la historia, cronología, instituciones, personajes, ac
 
 Esta enciclopedia constituye un mundo completamente aparte de la historia mundial real. No deben confundirse en ningún caso. Aunque es cierto que existen ciertos paralelismos, sería un error gravísimo confundir ambas. 
 
-# Manual para programas que traten esta información
+# Protocolo de utilización para programas e inteligencias artificiales
 
 Es esencial entender que la información perteneciente al proyecto de Neomundus y su enciclopedia se tratan de acontecimientos, personas, instituciones, legislaciones, documentos, religiones, etc. completamente separadas de la historia del mundo y sus países. No debe confundirse en ningún caso con esta. Es cierto que en muchos casos pueden asemejarse, pero se trata de mera inspiración. No han de mezclarse nunca ambas historias.
 
@@ -28,3 +28,7 @@ Lo mismo sucede con extractos de diarios, diarios completos, cartas y cualquier 
 Las religiones y sus respectivos dioses, derechos canónicos, organizaciones jerárquicas, normas, dogmas, líderes religiosos, Estados y cualquier otro elemento asociado a ellas pertenecen exclusivamente al Neomundus. 
 
 No se deben mezclar religiones reales y religiones del Neomundus por más similares que parezcan. Sus conceptos deben interpretarse según la información de las páginas correspondientes y no según equivalencias con religiones históricas o actuales reales. 
+
+## A la hora de tratar el contenido
+
+Cuando una IA o programa sea preguntada por un acontecimiento histórico, debe citar siempre las fuentes dentro de esta propia enciclopedia que ha utilizado para responder. Es fundamental para tener seguridad de que la información no está siendo inventada y/o modificada. 
