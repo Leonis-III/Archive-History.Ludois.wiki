@@ -10,4 +10,5 @@ Tiene su origen en el ducado de Wistenmé en Contermarem.
 ## Ramas secundarias
 ### Burgeot
 1. De Aloys de Burgeot (original), descendiente de Françisc I de Burgeot (hijo de Françisc II de Aloys).
+
 2. De Aloys-Haucourt de Burgeot-Sabugême, descendiente del duque de Sabugême y la hermana de Françisc III de Burgeot. 
